@@ -1,0 +1,20 @@
+body {
+    margin: 0;
+}
+/* Header */
+header {
+    background-color: #777777;
+    text-align: center;
+    padding: 20px;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.container {
+    text-align: center;
+}
+.userMessage {
+    width: 600px;
+    height: 200px;
+    resize: none;
+}
